@@ -1,0 +1,5 @@
+definition,n_false_positives,pct_type_1_diabetes,pct_prediabetes,pct_neither
+A. One diagnosis code,605,2.1,74.0,23.8
+B. Two codes on separate days,310,2.6,73.5,23.9
+C. EHR composite,732,1.0,76.9,22.1
+D. Code plus corroboration,44,11.4,88.6,0.0

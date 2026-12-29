@@ -1,0 +1,24 @@
+{
+  "n_patients": 20000,
+  "seed": 20261229,
+  "n_true_cases": 2281,
+  "true_risk_difference": -0.030000000000000002,
+  "homogeneous": {
+    "min_estimate": -0.03589254794581884,
+    "max_estimate": -0.030943288151683623,
+    "spread": 0.0049492597941352134,
+    "spread_as_pct_of_true_effect": 16.5,
+    "max_abs_bias": 0.005892547945818834,
+    "n_definitions_covering_truth": 4,
+    "n_definitions": 4
+  },
+  "heterogeneous": {
+    "min_estimate": -0.03589254794581884,
+    "max_estimate": -0.026652355620263024,
+    "spread": 0.009240192325555813,
+    "spread_as_pct_of_true_effect": 30.8,
+    "max_abs_bias": 0.005892547945818834,
+    "n_definitions_covering_truth": 4,
+    "n_definitions": 4
+  }
+}
